@@ -2,17 +2,21 @@ File full path: /client/index.php
 
 Main php file of the client (bus.meran.eu).
 
-Structure of contained elements:
+The elements structure:
 
 ```
 map-container
 zoomToMyPosition
+header-mobile
+	logo-mobile
+	beta-mobile
+	mobile-menu-btn
 panel
 	header
 		logo
-		language-switcher
-		btn-toggle
 		beta
+		language-switcher
+	btn-toggle
 	main
 		search-container
 			search-box
