@@ -1,0 +1,45 @@
+Main php file of the client (bus.meran.eu).
+
+Structure of contained elements:
+
+map-container
+zoomToMyPosition
+panel
+	header
+		logo
+		language-switcher
+		btn-toggle
+		beta
+	main
+		search-container
+			search-box
+				search-form
+			search-box result
+				listResults
+			panel-content-out
+				scroll
+					scroll-content
+						panel-content
+							variants
+								tabbed-content
+									tabs
+									deselectall
+									tab-container
+										tab-content
+											urbani
+												tick-list									
+										tab-content
+											extra
+												tick-list
+	footer-1
+		logos
+	footer-2
+		infocontatti
+		pages
+			servizio
+			impressum
+			contatti
+
+busPopup
+stopPopup
+credits
