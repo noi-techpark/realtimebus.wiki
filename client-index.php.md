@@ -1,7 +1,10 @@
+File full path: /client/index.php
+
 Main php file of the client (bus.meran.eu).
 
 Structure of contained elements:
 
+```
 map-container
 zoomToMyPosition
 panel
@@ -43,3 +46,4 @@ panel
 busPopup
 stopPopup
 credits
+```
